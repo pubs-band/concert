@@ -52,27 +52,36 @@ section{position:relative}
 }
 
 
-/* Exact supplied Christmas cover artwork */
-.top{display:none}
-.poster-hero{
-  min-height:0;
-  padding:0;
+/* Exact supplied Christmas cover artwork — centered and aligned */
+html, body { width:100%; min-width:0; overflow-x:hidden; }
+.top { display:none !important; }
+main { display:block; width:100%; max-width:none; margin:0 auto; }
+.poster-hero {
   display:flex;
+  flex-direction:row;
+  align-items:center;
   justify-content:center;
-  align-items:flex-start;
+  width:100%;
+  max-width:none;
+  min-height:0;
+  margin:0 auto;
+  padding:0;
   background:var(--deep);
   overflow:hidden;
+  text-align:center;
 }
-.poster-art{
+.poster-art {
   display:block;
-  width:100%;
-  max-width:1184px;
+  flex:0 1 1184px;
+  width:min(100%, 1184px);
+  max-width:100%;
   height:auto;
+  margin:0 auto;
   object-fit:contain;
 }
-@media(max-width:700px){
-  .poster-hero{min-height:0;padding:0}
-  .poster-art{width:100%;height:auto}
+@media (max-width:700px) {
+  .poster-hero { width:100%; min-height:0; padding:0; }
+  .poster-art { width:100%; max-width:100%; height:auto; }
 }
 
 </style>
